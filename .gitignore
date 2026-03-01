@@ -1,0 +1,10 @@
+node_modules/
+dist/
+data/
+logs/
+certs/
+*.db
+.env
+coverage/
+.DS_Store
+Thumbs.db
